@@ -17,5 +17,5 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=$A$" target="_blank"><
 
 ## Erosion layer
 Erosion layer is similar to the dilation layer, we also introduce the weights <a href="https://www.codecogs.com/eqnedit.php?latex=$\omega$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\omega$" title="$\omega$" /></a>, make the expression of erosion layer as:  
-<a href="https://www.codecogs.com/eqnedit.php?latex=$A=-\ln(-\sum&space;_{i=1}^{n}\omega&space;\mathrm{e}^{x_i})/k$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A=-\ln(-\sum&space;_{i=1}^{n}\omega&space;\mathrm{e}^{x_i})/k$" title="$A=-\ln(-\sum _{i=1}^{n}\omega \mathrm{e}^{x_i})/k$" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=$A=-\ln&space;(-k\sum&space;_{i=1}^{n}\omega_{i}\mathrm{e}^{x_i})$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A=-\ln&space;(-k\sum&space;_{i=1}^{n}\omega_{i}\mathrm{e}^{x_i})$" title="$A=-\ln (-k\sum _{i=1}^{n}\omega_{i}\mathrm{e}^{x_i})$" /></a>  
 where <a href="https://www.codecogs.com/eqnedit.php?latex=$A$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A$" title="$A$" /></a> is the feature map, the output of this erosion layer.
