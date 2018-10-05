@@ -5,7 +5,8 @@ Remain for further research.
 ## Problem 3: how can we determine the structuring element from one input image and one output image with MorphNet?
 A new kind of GAN?
 ## Problem 4: CNN can learn binary filters very well, what about grayscale filters?
-For the Gaussian blur, original gaussian low-pass filter is on left hand side whereas the weights learned by CNN is on right hand side.
+For the Gaussian blur, original gaussian low-pass filter is on left hand side whereas the weights learned by CNN is on right hand side.  
+
 ![](images/gaussian_filter.png)
 
 # Further improvement of MorphNet
