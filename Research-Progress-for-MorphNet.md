@@ -7,7 +7,8 @@ A new kind of GAN?
 ## Problem 4: CNN can learn binary filters very well, what about grayscale filters?
 For the Gaussian blur, original gaussian low-pass filter is on left hand side whereas the weights learned by CNN is on right hand side.  
 
-![](images/gaussian_filter.png)
+![](images/gaussian_filter.png)  
+![](images/gaussian_filter_5.png)
 
 # Further improvement of MorphNet
 ## Automatically learn dilation/erosion
