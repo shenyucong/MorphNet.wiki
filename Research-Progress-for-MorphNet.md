@@ -1,7 +1,7 @@
 ## Problem 1: having missing point in the learned structuring elements.
 The problem maybe comes from cannot round off the corner, organizing bias to solve it.
 ## Problem 2: how to create a mapping between structuring elements and the weights of MorphNet?
-Remain for further investment.
+Remain for further research.
 ## Problem 3: how can we determine the structuring element from one input image and one output image with MorphNet?
 A new kind of GAN?
 ## Problem 4: CNN can learn binary filters very well, what about grayscale filters?
