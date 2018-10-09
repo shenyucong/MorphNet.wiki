@@ -15,3 +15,8 @@ For the Gaussian blur, original gaussian low-pass filter is on left hand side wh
 # Further improvement of MorphNet
 ## Automatically learn dilation/erosion
 Smooth sign function. Adding smooth sign function ahead of current expression, test its performance on single layer MorphNet and multiple layer MorphNet with different structuring elements when creating target images.
+
+#Classification
+MorphNet in medical image, e.g. classification, enhancement.
+
+#Further Applications of MorphNet
