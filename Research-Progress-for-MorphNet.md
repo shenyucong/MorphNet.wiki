@@ -8,7 +8,9 @@ A new kind of GAN?
 For the Gaussian blur, original gaussian low-pass filter is on left hand side whereas the weights learned by CNN is on right hand side.  
 
 ![](images/gaussian_filter.png)  
-![](images/gaussian_filter_5.png)
+![](images/gaussian_filter_5.png)  
+![](images/random_3.png)  
+![](images/random_5.png)
 
 # Further improvement of MorphNet
 ## Automatically learn dilation/erosion
