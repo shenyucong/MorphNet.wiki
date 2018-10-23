@@ -19,6 +19,8 @@ Smooth sign function. Adding smooth sign function ahead of current expression, t
 # Classification  
 ![](images/structure.png)  
 The classification of geometry shapes.  
+Training: 2000 images in each class; testing: 500 images in each class. 5 classes totally.  
+
 CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epochs.  
 MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
 
