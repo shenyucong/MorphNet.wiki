@@ -20,7 +20,7 @@ Smooth sign function. Adding smooth sign function ahead of current expression, t
 ![](images/structure.png)  
 The classification of geometry shapes.  
 CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epochs.  
-MorphNet: training accuracy: almost 100%, testing accuracy: about 85%, but converges in 30 epochs.
+MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
 
 # Further Applications of MorphNet
 MorphNet in medical image, e.g. classification, enhancement.
