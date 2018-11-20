@@ -28,6 +28,7 @@ MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but co
 MorphNet in medical image, e.g. classification, enhancement.
 
 # Automatically learn dilation or erosion
-<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" title="A=\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\ln(\sum _{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\omega_{i} x_i})" /></a> 
+<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" title="A=\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\ln(\sum _{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\omega_{i} x_i})" /></a>.  
+
 The sigmoid function can be considered as smooth sign function, which makes automatically learning dilation or erosion possible.
 In the experiment, the single layer MorphNet can learn the dilation and erosion.
