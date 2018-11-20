@@ -1,5 +1,6 @@
 ## Problem 1: having missing point in the learned structuring elements.
-The problem maybe comes from cannot round off the corner, organizing bias to solve it.
+Solved. The new equation shows below:  
+<a href="https://www.codecogs.com/eqnedit.php?latex=$A=\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\omega_{i}&space;x_i})&plus;b_i$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A=\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\omega_{i}&space;x_i})&plus;b_i$" title="$A=\ln(\sum _{i=1}^{n}\mathrm{e}^{\omega_{i} x_i})+b_i$" /></a>
 ## Problem 2: how to create a mapping between structuring elements and the weights of MorphNet?
 Remain for further research.
 ## Problem 3: how can we determine the structuring element from one input image and one output image with MorphNet?
