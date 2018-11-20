@@ -23,6 +23,9 @@ Training: 2000 images in each class; testing: 500 images in each class. 5 classe
 
 CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epochs.  
 MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
+## Opening for classification
+![](images/rename.png)  
+This network is hard to converge, show the math of the gradient.
 
 # Further Applications of MorphNet
 MorphNet in medical image, e.g. classification, enhancement.
