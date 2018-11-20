@@ -15,7 +15,11 @@ For the Gaussian blur, original gaussian low-pass filter is on left hand side wh
 
 # Further improvement of MorphNet
 ## Automatically learn dilation/erosion
-Smooth sign function. Adding smooth sign function ahead of current expression, test its performance on single layer MorphNet and multiple layer MorphNet with different structuring elements when creating target images.
+Smooth sign function. Adding smooth sign function ahead of current expression, test its performance on single layer MorphNet and multiple layer MorphNet with different structuring elements when creating target images.  
+<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" title="A=\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\ln(\sum _{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\omega_{i} x_i})" /></a>.  
+
+The sigmoid function can be considered as smooth sign function, which makes automatically learning dilation or erosion possible.
+In the experiment, the single layer MorphNet can learn the dilation and erosion.
 
 # Classification  
 ![](images/structure.png)  
@@ -30,9 +34,3 @@ This network is hard to converge, show the math of the gradient.
 
 # Further Applications of MorphNet
 MorphNet in medical image, e.g. classification, enhancement.
-
-# Automatically learn dilation or erosion
-<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" title="A=\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\ln(\sum _{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\omega_{i} x_i})" /></a>.  
-
-The sigmoid function can be considered as smooth sign function, which makes automatically learning dilation or erosion possible.
-In the experiment, the single layer MorphNet can learn the dilation and erosion.
