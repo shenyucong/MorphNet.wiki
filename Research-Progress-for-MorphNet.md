@@ -30,7 +30,7 @@ CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epo
 MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
 ## Morphological Residual for classification
 ![](images/residue.png)  
-This network is hard to converge, show the math of the gradient.
+In this network, training accuracy: around 99%, testing accuracy: around 85%. converges in 20 epochs.
 
 # Further Applications of MorphNet
 MorphNet in medical image, e.g. classification, enhancement.
