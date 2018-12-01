@@ -34,8 +34,11 @@ MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but co
 ![](images/residue.png)  
 In this network, training accuracy: around 99%, testing accuracy: around 85%. converges in 20 epochs.
 
-After the dataset increased to 20000 images in each class for training, 5000 images in each class for testing.
-The training accuracy: around 99% testing accuracy: 98%. converges in 20 epochs.
+## Increase the Dataset
+After increase the dataset to 20000 images in each class for training, 5000 images in each class for testing.  
+CNN: training accuracy: around 99%, testing accuracy: 99.5%, converges in 10 epochs.  
+Morphological residual: training accuracy: around 99%, testing accuracy: 98.89%, converges in 10 epochs.
+
 
 # Further Applications of MorphNet
 MorphNet in medical image, e.g. classification, enhancement.
