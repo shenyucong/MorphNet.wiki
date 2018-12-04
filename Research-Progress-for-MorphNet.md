@@ -30,14 +30,25 @@ Training: 2000 images in each class; testing: 500 images in each class. 5 classe
 
 CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epochs.  
 MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
-## Morphological Residual for classification
+## Morphological Residue for classification
 ![](images/residue.png)  
 In this network, training accuracy: around 99%, testing accuracy: around 85%. converges in 20 epochs.
 
 ## Increase the Dataset
-After increase the dataset to 20000 images in each class for training, 5000 images in each class for testing.  
+After increase the dataset to 20,000 images in each class for training, 5,000 images in each class for testing. Therefore, there's 100,000 images for training, 25,000 images for testing.  
+
 CNN: training accuracy: around 99%, testing accuracy: 99.5%, converges in 10 epochs.  
-Morphological residual: training accuracy: around 99%, testing accuracy: 98.89%, converges in 10 epochs.
+![](images/cnn_acc.png)   
+Training accuracy for CNN.  
+![](images/cnn_loss.png)   
+Loss curve for CNN.  
+Morphological residue: training accuracy: around 99%, testing accuracy: 98.89%, converges in 10 epochs.  
+![](images/train_acc.png)   
+Training accuracy for Morphological residue.  
+![](images/training_loss.png)   
+Loss curve for Morphological residue.  
+The training result of CNN and Morphological residue is approaching. But morphological residue has much fewer parameters.  
+
 
 
 # Further Applications of MorphNet
