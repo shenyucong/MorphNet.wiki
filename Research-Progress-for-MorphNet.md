@@ -52,4 +52,3 @@ The training result of CNN and Morphological residue is approaching. But morphol
 
 
 # Further Applications of MorphNet
-MorphNet in medical image, e.g. classification, enhancement.
