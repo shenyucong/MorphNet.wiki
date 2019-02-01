@@ -49,6 +49,10 @@ Training accuracy for Morphological residue.
 Loss curve for Morphological residue.  
 The training result of CNN and Morphological residue is approaching. But morphological residue has much fewer parameters.  
 
+## Morphological residue classification on traffic sign dataset  
+Train on German Traffic Sign Benchmark dataset. 31,367 images for training, 7842 images for testing. During the preprocessing, convert all the images to grayscale images, and resize them to 28*28.
 
+Result on CNN: training accuracy converges at about 94%, testing accuracy is 97.94%, in 200 epochs.
+Morphological residue: training accuracy converges at about 97%, testing accuracy is 94.64%, in 50 epochs.
 
 # Further Applications of MorphNet
