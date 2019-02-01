@@ -54,5 +54,8 @@ Train on German Traffic Sign Benchmark dataset. 31,367 images for training, 7842
 
 Result on CNN: training accuracy converges at about 94%, testing accuracy is 97.94%, in 200 epochs.
 Morphological residue: training accuracy converges at about 98%, testing accuracy is 95.35%%, in 50 epochs.
+training accuracy and loss curve for MNN:  
+![](images/training_loss_mnn.png)  
+![](images/train_acc_mnn.png)
 
 # Further Applications of MorphNet
