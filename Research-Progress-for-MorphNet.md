@@ -53,7 +53,7 @@ The training result of CNN and Morphological residue is approaching. But morphol
 Train on German Traffic Sign Benchmark dataset. There're 39209 images in total. 31,367 images for training, 7842 images for testing. During the preprocessing, convert all the images to grayscale images, and resize them to 28*28.
 
 Result on CNN: training accuracy converges at about 94%, testing accuracy is 97.94%, in 200 epochs.  
-Morphological residue: training accuracy converges at about 98%, testing accuracy is 95.35%%, in 50 epochs; with dropout, 95.97% testing accuracy in 50 epochs.
+Morphological residue: training accuracy converges at about 98%, testing accuracy is 95.35%%, in 50 epochs; with dropout, 96.49% testing accuracy in 50 epochs.
  
 Training accuracy and loss curve for MNN:  
 ![](images/training_loss_mnn.png)  
