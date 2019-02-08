@@ -57,6 +57,9 @@ Morphological residue: training accuracy converges at about 98%, testing accurac
  
 Training accuracy and loss curve for MNN:  
 ![](images/training_loss_mnn.png)  
-![](images/train_acc_mnn.png)
+![](images/train_acc_mnn.png)  
+
+The result on compliment of test images:  
+Traffic sign: 5% test accuracy by Mophorlogical residue
 
 # Further Applications of MorphNet
