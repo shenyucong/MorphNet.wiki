@@ -60,6 +60,12 @@ Training accuracy and loss curve for MNN:
 ![](images/train_acc_mnn.png)  
 
 The result on compliment of test images:  
-Traffic sign: 5% test accuracy by Mophorlogical residue
+Traffic sign: 5% test accuracy by Mophorlogical residue.  
+
+testing accuracy      | CNN     | MNN    
+-------- | :-----------:  | :-----------: 
+MNIST     | 99.7%     | 98.93%  
+geometry shapes     | 99.5%     | 98.89%  
+traffic sign     | 97.94%     | 96.49%  
 
 # Further Applications of MorphNet
