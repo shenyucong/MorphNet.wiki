@@ -67,5 +67,6 @@ testing accuracy      | CNN     | MNN
 MNIST     | 99.7%     | 98.93%  
 geometry shapes     | 99.5%     | 98.89%  
 traffic sign     | 97.94%     | 96.49%  
+cirfar 10     | 96.53%     | around 23%  
 
 # Further Applications of MorphNet
