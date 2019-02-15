@@ -1,6 +1,5 @@
 ## Problem 1: having missing point in the learned structuring elements.
 Solved. The new equation shows below:  
-<a href="https://www.codecogs.com/eqnedit.php?latex=$A=\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\omega_{i}&space;x_i})&plus;b_i$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A=\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\omega_{i}&space;x_i})&plus;b_i$" title="$A=\ln(\sum _{i=1}^{n}\mathrm{e}^{\omega_{i} x_i})+b_i$" /></a>.  
 The grayscale structuring elements:  
 ![](images/dilation_grayscale.png) 
 ## Problem 2: how to create a mapping between structuring elements and the weights of MorphNet?
@@ -18,7 +17,6 @@ For the Gaussian blur, original gaussian low-pass filter is on left hand side wh
 # Further improvement of MorphNet
 ## Automatically learn dilation/erosion
 Smooth sign function. Adding smooth sign function ahead of current expression, test its performance on single layer MorphNet and multiple layer MorphNet with different structuring elements when creating target images.  
-<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\ln(\sum&space;_{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1&plus;\mathrm{e}^x}\omega_{i}&space;x_i})" title="A=\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\ln(\sum _{i=1}^{n}\mathrm{e}^{\frac{\mathrm{e}^x}{1+\mathrm{e}^x}\omega_{i} x_i})" /></a>.  
 
 The sigmoid function can be considered as smooth sign function, which makes automatically learning dilation or erosion possible.
 In the experiment, the single layer MorphNet can learn the dilation and erosion.
@@ -31,7 +29,6 @@ Training: 2000 images in each class; testing: 500 images in each class. 5 classe
 CNN: training accuracy: about 98%, testing accuracy: 98.56%, converges in 70 epochs.  
 MorphNet: training accuracy: almost 100%, testing accuracy: about 83.32%, but converges in 30 epochs.
 ## Morphological Residue for classification
-![](images/residue.png)  
 In this network, training accuracy: around 99%, testing accuracy: around 85%. converges in 20 epochs.
 
 ## Increase the Dataset
